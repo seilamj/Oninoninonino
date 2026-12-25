@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A AMAZÔNIA — Jogo indie de sobrevivência e terror ambientado na Floresta Amazônica com folclore brasileiro e estética retrô PS1." />
+  <title>A AMAZÔNIA — Nem tudo que habita a floresta deveria ser encontrado.</title>
+
+  <!-- Tipografia moderna (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Ícones leves (Lucide Icons via CDN) -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <!-- Folha de estilos principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navegação Principal -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Início — A Amazônia">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">A AMAZÔNIA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre o jogo</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#download">Download</a>
+        <a href="#creditos">Créditos</a>
+      </nav>
+
+      <!-- Seletor de Tema (Claro / Escuro / Sistema) -->
+      <div class="theme-switcher" role="group" aria-label="Alternar tema de cor">
+        <button type="button" class="theme-btn" data-theme-value="light" title="Modo claro" aria-label="Ativar modo claro">
+          <i data-lucide="sun"></i>
+        </button>
+        <button type="button" class="theme-btn" data-theme-value="dark" title="Modo escuro" aria-label="Ativar modo escuro">
+          <i data-lucide="moon"></i>
+        </button>
+        <button type="button" class="theme-btn" data-theme-value="system" title="Automático (Sistema)" aria-label="Seguir tema do sistema">
+          <i data-lucide="monitor"></i>
+        </button>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#sobre">Sobre o jogo</a>
+      <a href="#caracteristicas">Características</a>
+      <a href="#download">Download</a>
+      <a href="#creditos">Créditos</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção 1: Página Inicial (Hero) -->
+    <section id="inicio" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1920&q=80"
+          alt="Densa floresta tropical amazônica coberta por neblina"
+          class="hero-image"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content reveal">
+        <p class="eyebrow">SOBREVIVÊNCIA &bull; TERROR PSICOLÓGICO &bull; ESTÉTICA PS1</p>
+        <h1 class="hero-title">A AMAZÔNIA</h1>
+        <blockquote class="hero-quote">
+          “Nem tudo que habita a floresta deveria ser encontrado.”
+        </blockquote>
+        <p class="hero-description">
+          Uma experiência indie de exploração, isolamento e suspense no coração de uma reserva protegida. 
+          Guiado apenas por registros antigos e pelo eco da mata, você terá de sobreviver à noite enquanto procura uma estação esquecida há décadas.
+        </p>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn btn-secondary">
+            <i data-lucide="compass"></i>
+            <span>Conhecer o jogo</span>
+          </a>
+          <a href="#download" class="btn btn-primary">
+            <i data-lucide="download"></i>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 2: História do Jogo -->
+    <section id="sobre" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <span class="section-tag">ARQUIVO 01 // INTRODUÇÃO</span>
+          <h2 class="section-title">Sobre o jogo</h2>
+          <p>
+            O jogador assume o papel de um funcionário de uma base científica responsável por monitorar uma extensa região protegida da Amazônia.
+          </p>
+          <p>
+            Durante uma missão de observação que deveria durar apenas um dia, ele acaba perdido na floresta. Sem sinal de rádio e longe de qualquer ajuda, sua única esperança é encontrar uma antiga estação de comunicação abandonada há aproximadamente 25 anos.
+          </p>
+          <p>
+            Enquanto explora a região, encontrará pontos de observação, suprimentos, documentos e registros que revelam aos poucos que existe algo estranho naquela floresta.
+          </p>
+          <p>
+            A região também guarda relatos sobre criaturas desconhecidas e figuras do folclore brasileiro.
+          </p>
+        </div>
+
+        <aside class="about-card reveal" aria-label="Ficha técnica rápida">
+          <div class="about-card-header">
+            <i data-lucide="file-text"></i>
+            <span>RELATÓRIO DE CAMPO</span>
+          </div>
+          <ul class="dossier-list">
+            <li>
+              <span class="dossier-label">Gênero</span>
+              <span class="dossier-value">Sobrevivência / Terror</span>
+            </li>
+            <li>
+              <span class="dossier-label">Direção de Arte</span>
+              <span class="dossier-value">Retrô 3D (Era PS1)</span>
+            </li>
+            <li>
+              <span class="dossier-label">Ambientação</span>
+              <span class="dossier-value">Floresta Amazônica</span>
+            </li>
+            <li>
+              <span class="dossier-label">Inspiração</span>
+              <span class="dossier-value">Folclore Brasileiro</span>
+            </li>
+            <li>
+              <span class="dossier-label">Estação Alvo</span>
+              <span class="dossier-value">Inativa (~25 anos)</span>
+            </li>
+            <li>
+              <span class="dossier-label">Status</span>
+              <span class="dossier-value status-badge">Em desenvolvimento</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Seção 3: Características do Jogo -->
+    <section id="caracteristicas" class="section features-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ARQUIVO 02 // ELEMENTOS</span>
+          <h2 class="section-title">Características do jogo</h2>
+          <p class="section-subtitle">
+            Mecânicas minimalistas e uma direção visual focada na tensão constante do isolamento.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=75"
+                alt="Trilha fechada em meio à vegetação densa"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="map" class="feature-icon"></i>
+              <h3>Exploração de uma grande região</h3>
+              <p>Percorra trilhas densas, rios e clareiras em uma vasta área protegida da Amazônia onde a orientação exige atenção ao ambiente.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=75"
+                alt="Equipamentos de acampamento e sobrevivência"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="backpack" class="feature-icon"></i>
+              <h3>Sobrevivência e recursos</h3>
+              <p>Gerencie suprimentos escassos encontrados pelo caminho para manter sua jornada em direção à antiga estação de rádio.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=75"
+                alt="Estrutura antiga e abandonada cercada pela natureza"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="folder-search" class="feature-icon"></i>
+              <h3>Investigação de documentos</h3>
+              <p>Examine pontos de observação, diários e instalações abandonadas para reconstruir fragmentos do que aconteceu na região.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=75"
+                alt="Sombras misteriosas entre árvores antigas"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="eye" class="feature-icon"></i>
+              <h3>Folclore brasileiro</h3>
+              <p>Encare relatos e presenças inspiradas em criaturas desconhecidas e lendas tradicionais do imaginário brasileiro.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=75"
+                alt="Crepúsculo sobre a mata fechada"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="sun-moon" class="feature-icon"></i>
+              <h3>Ciclo de dia e noite</h3>
+              <p>A passagem do tempo transforma a visibilidade, os sons da mata e o nível de risco durante cada exploração.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=75"
+                alt="Neblina densa em floresta escura"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="ghost" class="feature-icon"></i>
+              <h3>Atmosfera de terror e mistério</h3>
+              <p>Desenho sonoro opressivo, silêncios prolongados e suspense construído sem depender de sustos exagerados.</p>
+            </div>
+          </article>
+
+          <article class="feature-card feature-card-wide reveal">
+            <div class="feature-media">
+              <img
+                src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=1000&q=75"
+                alt="Paisagem florestal com estética granulada e atmosférica"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-body">
+              <i data-lucide="monitor-dot" class="feature-icon"></i>
+              <h3>Gráficos retrô inspirados na era PS1</h3>
+              <p>Texturas de baixa resolução, iluminação atmosférica e neblina espessa que evocam os clássicos jogos de terror da quinta geração, intensificando o mistério em cada sombra.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4: Área de Download -->
+    <section id="download" class="section download-section">
+      <div class="container">
+        <div class="download-box reveal">
+          <span class="section-tag">ARQUIVO 03 // ACESSO</span>
+          <h2 class="section-title">Entre na floresta</h2>
+          <p class="download-text">
+            A área de download está preparada para o lançamento oficial. O link de distribuição será disponibilizado diretamente neste botão assim que o pacote estiver pronto.
+          </p>
+
+          <!-- Botão configurável via script.js (DOWNLOAD_CONFIG.url) -->
+          <button type="button" id="downloadBtn" class="btn btn-primary btn-download">
+            <i data-lucide="download"></i>
+            <span>BAIXAR A AMAZÔNIA</span>
+          </button>
+
+          <p class="download-note" id="downloadFeedback" role="status" aria-live="polite">
+            Link de download ainda não configurado. O jogo pode estar em fase de desenvolvimento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 5: Créditos -->
+    <section id="creditos" class="section credits-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ARQUIVO 04 // EQUIPE</span>
+          <h2 class="section-title">Créditos</h2>
+          <p class="section-subtitle">
+            Ferramentas e inteligências artificiais que colaboraram na criação do jogo e deste site oficial.
+          </p>
+        </div>
+
+        <div class="credits-group reveal">
+          <h3 class="credits-heading">Jogo feito por</h3>
+          <div class="credits-grid">
+            <div class="credit-card">
+              <div class="credit-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <rect width="48" height="48" rx="10" fill="currentColor" fill-opacity="0.1"/>
+                  <path d="M24 12L34 34H28.8L26.7 28.8H21.3L19.2 34H14L24 12ZM24 19.6L22.2 24.4H25.8L24 19.6Z" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="credit-name">Claude</span>
+            </div>
+
+            <div class="credit-card">
+              <div class="credit-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <rect width="48" height="48" rx="10" fill="currentColor" fill-opacity="0.1"/>
+                  <path d="M24 13C19.5 13 15.8 16.7 15.8 21.2C15.8 22.8 16.3 24.3 17.1 25.5L15.4 31.6L21.6 29.9C22.4 30.2 23.2 30.4 24 30.4C28.5 30.4 32.2 26.7 32.2 22.2C32.2 17.7 28.5 13 24 13Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="credit-name">ChatGPT</span>
+            </div>
+
+            <div class="credit-card">
+              <div class="credit-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <rect width="48" height="48" rx="10" fill="currentColor" fill-opacity="0.1"/>
+                  <path d="M19 17L12 24L19 31M29 17L36 24L29 31M26 14L22 34" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="credit-name">OpenCode</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="credits-group reveal">
+          <h3 class="credits-heading">Site feito por</h3>
+          <div class="credits-grid credits-grid-two">
+            <div class="credit-card">
+              <div class="credit-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <rect width="48" height="48" rx="10" fill="currentColor" fill-opacity="0.1"/>
+                  <path d="M12 28C12 21.5 15.5 17 19.5 17C22.5 17 24 20 24 22.5C24 20 25.5 17 28.5 17C32.5 17 36 21.5 36 28C36 30.8 34 32 32 32C28.8 32 26.2 28 24 24.5C21.8 28 19.2 32 16 32C14 32 12 30.8 12 28Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="credit-name">Meta AI</span>
+            </div>
+
+            <div class="credit-card">
+              <div class="credit-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <rect width="48" height="48" rx="10" fill="currentColor" fill-opacity="0.1"/>
+                  <path d="M24 12C24 19.2 28.8 24 36 24C28.8 24 24 28.8 24 36C24 28.8 19.2 24 12 24C19.2 24 24 19.2 24 12Z" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="credit-name">Gemini</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">A AMAZÔNIA</span>
+        <p class="footer-quote">“Nem tudo que habita a floresta deveria ser encontrado.”</p>
+      </div>
+
+      <div class="footer-meta">
+        <p>Créditos: Claude, ChatGPT, OpenCode (Jogo) &bull; Meta AI, Gemini (Site)</p>
+        <p>&copy; <span id="currentYear">2026</span> A Amazônia. Este jogo ainda pode estar em desenvolvimento.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="script.js" defer></script>
+</body>
+</html>
